@@ -74,7 +74,6 @@ h1 { font-size: 20px; line-height: 24px; margin: 0; }
 .actions { display: flex; gap: 8px; padding-top: 8px; }
 .btn { flex: 1; min-height: 44px; border-radius: 12px; background: var(--soft); font-weight: 600; font-size: 15px;
   display: flex; align-items: center; justify-content: center; text-decoration: none; color: var(--text); padding: 0 6px; white-space: nowrap; }
-.btn.main { background: var(--brand); color: #1d1000; }
 .parcel { padding: 12px 16px 14px; }
 
 /* Тиждень */

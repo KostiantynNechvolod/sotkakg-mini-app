@@ -113,7 +113,6 @@
     const isTtn = /\d{6}/.test(ttn);
     if (!phone && !isTtn) return null;
     return h('div', { class: 'actions' },
-      phone && h('a', { class: 'btn main', href: 'tel:' + phone }, 'Подзвонити'),
       phone && h('button', { class: 'btn', onclick: () => copy(phone) }, '⧉ Номер'),
       isTtn && h('button', { class: 'btn', onclick: () => copy(ttn) }, '⧉ ТТН'));
   }
